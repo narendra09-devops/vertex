@@ -175,7 +175,7 @@ function playSound(soundName) {
 
 function setThinkingState(isThinking) {
   vertexAvatar.classList.toggle("is-thinking", isThinking);
-  avatarStatus.textContent = isThinking ? "Thinking about your question..." : "Ready for your next space question.";
+  avatarStatus.textContent = isThinking ? "Thinking about your request..." : "Ready for your next request.";
   if (isThinking) {
     setVoiceMode("processing", "VERTEX is thinking about the answer.");
   } else if (!recognitionActive && voiceMode !== "speaking" && voiceMode !== "unsupported") {
@@ -428,7 +428,7 @@ function setVoiceMode(mode, message) {
 
   if (voiceStatusText) {
     const messageMap = {
-      ready: "Tap Talk to Vertex and ask a question out loud.",
+      ready: "Tap Talk to Vertex and ask a request out loud.",
       listening: "Speak your question now. VERTEX is listening.",
       processing: "VERTEX is preparing an answer.",
       speaking: "VERTEX is speaking the completed answer.",
@@ -1307,7 +1307,7 @@ async function loadDashboardData() {
     const apod = await fetchJson("/api/nasa/apod");
     renderApod(apod);
   } catch (error) {
-    showCardError(apodCard, error?.message || "NASA data could not load, but the chatbot still works.");
+    showCardError(apodCard, error?.message || "NASA data could not load, but the AI console still works.");
   }
 
   try {

@@ -1,10 +1,10 @@
-# VERTEX Deployment Notes
+# Vertex AI Operating System Deployment Notes
 
-VERTEX can be shown locally or deployed online. Do not deploy until the project is tested locally first.
+Vertex AI Operating System can be shown locally or deployed online. Test the project locally before deploying.
 
 ## Option 1: Run Locally
 
-This is the easiest option for a school demo.
+This is the easiest option for a portfolio demo.
 
 ```bash
 python3 -m venv --clear .venv
@@ -79,5 +79,5 @@ Replit is useful for simple classroom demos.
 
 - Never upload `.env` to GitHub.
 - Keep `GROQ_API_KEY` private.
-- If the online AI does not work, VERTEX still works with the local brain.
-- Test the app before presenting it to the teacher.
+- If the online AI does not work, Vertex still works with the local brain.
+- Test the app before presenting or publishing it.

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title desc">
-  <title id="title">VERTEX backup space image</title>
+  <title id="title">Vertex backup space image</title>
   <desc id="desc">A simple local space illustration used when NASA APOD is unavailable.</desc>
   <rect width="1200" height="700" fill="#050914"/>
   <circle cx="970" cy="160" r="82" fill="#ffd166"/>
@@ -23,5 +23,5 @@
     <circle cx="470" cy="585" r="3"/>
     <circle cx="145" cy="625" r="2"/>
   </g>
-  <text x="600" y="620" text-anchor="middle" fill="#eef6ff" font-family="Arial, sans-serif" font-size="36" font-weight="700">VERTEX SPACE VIEW</text>
+  <text x="600" y="620" text-anchor="middle" fill="#eef6ff" font-family="Arial, sans-serif" font-size="36" font-weight="700">VERTEX AI OS VIEW</text>
 </svg>

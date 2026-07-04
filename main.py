@@ -35,7 +35,7 @@ ISS_API_URL = "http://api.open-notify.org/iss-now.json"
 APOD_CACHE_SECONDS = 60 * 60
 
 # This list stores the most recent chat messages while Flask is running.
-# It resets when the app is restarted, which is fine for a beginner project.
+# It resets when the app is restarted.
 CHAT_HISTORY = []
 MAX_HISTORY_MESSAGES = 20
 
@@ -47,30 +47,30 @@ APOD_CACHE = {
 }
 
 MISSION_COMMANDER_PROFILE = {
-    "role": "Mission Commander",
+    "role": "System Architect",
     "name": "Rounak Singh",
     "full_name": "Rounak Singh",
-    "subtitle": "Space Explorer • AI Innovator • Future Scientist",
+    "subtitle": "AI Product Builder • Flask Developer • Systems Thinker",
     "status": "ONLINE",
     "mission_day": "001",
     "class_name": "7 E",
     "school": "Delhi World Public School",
     "location": "Greater Noida, India",
-    "age": "Class 7 Student",
-    "project": "VERTEX – Space AI Assistant",
+    "age": "Student Developer",
+    "project": "Vertex AI Operating System",
     "flag": "🇮🇳",
     "mission_status": {
         "status": "ONLINE",
-        "clearance": "LEVEL 7",
-        "agency": "ISRO",
-        "mission": "Exploring the Universe using AI and Curiosity",
-        "chandrayaan_card": "Chandrayaan-3 Mission Profile"
+        "clearance": "PORTFOLIO READY",
+        "agency": "VERTEX",
+        "mission": "Coordinating AI, data, APIs, and interactive learning modules",
+        "chandrayaan_card": "AI Operating System Profile"
     },
     "mission_log": (
-        "Hello! I'm Rounak, a Class 7 student who loves space and technology. "
-        "I created VERTEX Space Assistant to make learning about the universe fun and interactive. "
-        "I hope this project inspires others to explore science, ask questions, and dream big! "
-        "Every great mission starts with curiosity!"
+        "Hello! I'm Rounak, a student developer who enjoys building practical AI products. "
+        "I created Vertex AI Operating System as a portfolio-ready Flask application that combines "
+        "a local knowledge base, optional Groq AI, live APIs, voice controls, dashboards, and quizzes. "
+        "The project shows how a simple Python web app can feel like a polished AI command center."
     ),
     "interests": [
         {"icon": "🚀", "title": "Space"},
@@ -93,17 +93,17 @@ MISSION_COMMANDER_PROFILE = {
         {"label": "Favorite Telescope", "value": "James Webb Space Telescope"}
     ],
     "dream_careers": [
-        {"title": "AI Engineer", "description": "Build intelligent systems that help people learn faster."},
-        {"title": "ISRO Scientist", "description": "Build missions that explore the Moon, Mars, and beyond."},
-        {"title": "Aerospace Engineer", "description": "Create rockets and spacecraft that can travel safely."},
-        {"title": "Space Technology Innovator", "description": "Build tools for the next generation of explorers."}
+        {"title": "AI Engineer", "description": "Build intelligent systems that solve practical problems."},
+        {"title": "Full-Stack Developer", "description": "Create reliable web applications with useful interfaces."},
+        {"title": "Product Engineer", "description": "Turn ideas into polished, testable software experiences."},
+        {"title": "Technology Innovator", "description": "Build tools that make complex information easier to use."}
     ],
     "achievements": [
-        "Built VERTEX",
+        "Built Vertex AI OS",
         "NASA API Integration",
-        "ISRO Dashboard",
-        "Mission Control",
-        "Space Quiz Academy",
+        "Operations Dashboard",
+        "Voice Interface",
+        "Quiz Engine",
         "300+ Questions",
         "Groq AI",
         "Render Deployment"
@@ -120,13 +120,13 @@ MISSION_COMMANDER_PROFILE = {
         {"year": "2024", "title": "Started learning programming.", "detail": "Built a foundation with Python, HTML, CSS, and simple projects."},
         {"year": "2024", "title": "Built first websites.", "detail": "Learned how to create interactive pages and connect them with data."},
         {"year": "2025", "title": "Started AI projects.", "detail": "Explored APIs, local knowledge bases, and smarter experiences."},
-        {"year": "2025", "title": "Built VERTEX Space Assistant.", "detail": "Created a space learning dashboard with chatbot, quiz, and mission control."},
-        {"year": "Future", "title": "Dreaming of joining ISRO.", "detail": "Continuing to study science, code, and space technology."}
+        {"year": "2025", "title": "Built Vertex AI Operating System.", "detail": "Created a portfolio-ready AI dashboard with chat, quiz, live data, voice, and diagnostics."},
+        {"year": "Future", "title": "Growing as an AI product builder.", "detail": "Continuing to study software engineering, AI systems, and product design."}
     ],
     "contact": [
         {"label": "Email", "value": "rounak.singh1711@gmail.com", "href": "mailto:rounak.singh1711@gmail.com"},
         {"label": "GitHub", "value": "https://github.com/rounak-project", "href": "https://github.com/rounak-project"},
-        {"label": "Project", "value": "VERTEX – Space AI Assistant", "href": "/#project-summary"},
+        {"label": "Project", "value": "Vertex AI Operating System", "href": "/#project-summary"},
         {"label": "LinkedIn", "value": "Coming Soon", "href": "#"},
         {"label": "Portfolio", "value": "Coming Soon", "href": "#"}
     ],
@@ -152,7 +152,7 @@ def load_json_file_or_default(file_name, default_value):
 
 @lru_cache(maxsize=1)
 def get_repo_code_lines():
-    """Count the approximate code size for the mission commander profile."""
+    """Count the approximate code size for the architect profile."""
     total_lines = 0
     for path in BASE_DIR.rglob("*"):
         if not path.is_file():
@@ -324,10 +324,10 @@ def add_to_chat_history(speaker, message):
 def get_backup_apod():
     """Return a local APOD-style card when NASA is unavailable."""
     return {
-        "title": "VERTEX Backup Space View",
+        "title": "Vertex Backup Space View",
         "date": "Local demo image",
         "explanation": (
-            "NASA data is not available right now, so VERTEX is showing a "
+            "NASA data is not available right now, so Vertex is showing a "
             "local backup space image. The rest of the dashboard still works."
         ),
         "image_url": url_for("static", filename="images/apod-backup.svg"),
@@ -473,7 +473,7 @@ def agencies():
 
 @app.route("/api/iss")
 def iss_tracker():
-    """API route for the Mission Control ISS tracker card."""
+    """API route for the Operations Center ISS tracker card."""
     return jsonify(get_iss_location())
 
 
@@ -486,7 +486,7 @@ def launches():
 @app.route("/mission-commander")
 @app.route("/about")
 def mission_commander():
-    """Render the futuristic Mission Commander profile."""
+    """Render the Vertex system architect profile."""
     return render_template(
         "about.html",
         profile=MISSION_COMMANDER_PROFILE,
@@ -508,7 +508,7 @@ def sky_explorer():
 
 @app.route("/api/quiz-database")
 def quiz_database():
-    """API route for the local Space Quiz Academy database."""
+    """API route for the local quiz engine database."""
     return jsonify(get_quiz_database())
 
 

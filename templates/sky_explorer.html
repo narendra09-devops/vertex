@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VERTEX Sky Explorer</title>
+  <title>Vertex Sky Intelligence Module</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
   <link rel="stylesheet" href="{{ sky_explorer_css }}">
 </head>
@@ -17,14 +17,14 @@
   <main class="sky-shell">
     <section class="sky-hero glass-panel">
       <div>
-        <p class="eyebrow">VERTEX Module</p>
-        <h1>Sky Explorer</h1>
-        <p class="sky-subtitle">Explore the night sky in real time.</p>
+        <p class="eyebrow">Vertex Module</p>
+        <h1>Sky Intelligence</h1>
+        <p class="sky-subtitle">Inspect real-time sky data inside the Vertex operating dashboard.</p>
       </div>
       <div class="sky-hero-meta">
         <span class="sky-pill">Stellarium Web</span>
         <span class="sky-pill sky-pill-accent">Real-time sky map</span>
-        <a class="hero-button" href="{{ url_for('home') }}">Back to Dashboard</a>
+        <a class="hero-button" href="{{ url_for('home') }}">Back to Vertex AI OS</a>
       </div>
     </section>
 
@@ -110,7 +110,7 @@
         <section class="sky-card glass-panel">
           <div class="sky-panel-head compact">
             <div>
-              <p class="eyebrow">VERTEX AI</p>
+              <p class="eyebrow">Vertex AI</p>
               <h3>Ask About the Sky</h3>
             </div>
           </div>
@@ -122,7 +122,7 @@
               autocomplete="off"
               required
             >
-            <button class="hero-button primary" type="submit">Ask VERTEX</button>
+            <button class="hero-button primary" type="submit">Ask Vertex</button>
           </form>
           <p class="sky-ai-hint">Local knowledge is checked first. Groq is used only when needed.</p>
           <div id="skyAiResponse" class="sky-ai-response">

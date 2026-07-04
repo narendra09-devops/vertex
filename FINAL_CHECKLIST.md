@@ -1,6 +1,6 @@
 # VERTEX Final Testing Checklist
 
-Use this checklist before the school demo.
+Use this checklist before the portfolio demo.
 
 - [ ] App opens at `http://127.0.0.1:5000`
 - [ ] If port `5000` is busy, app opens at `http://127.0.0.1:5001`

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>VERTEX Space Dashboard</title>
+  <title>Vertex AI Operating System</title>
   <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 <body>
@@ -17,8 +17,8 @@
 
   <header class="mission-header glass-panel" aria-label="System header">
     <div class="mission-header-left">
-      <span class="mission-mark" aria-hidden="true">🚀</span>
-      <strong>VERTEX</strong>
+      <span class="mission-mark" aria-hidden="true">V</span>
+      <strong>Vertex AI Operating System</strong>
     </div>
     <div class="mission-header-right">
       <div class="status-indicator status-indicator-inline" aria-label="System status">
@@ -44,7 +44,7 @@
           <span class="brand-mark">V</span>
           <div class="brand-copy">
             <strong>VERTEX</strong>
-            <small>Space Assistant</small>
+            <small>AI Operating System</small>
           </div>
         </div>
 
@@ -60,9 +60,9 @@
                 <span class="nav-icon" aria-hidden="true">⌂</span>
                 <span class="nav-label">Home</span>
               </a>
-              <a class="nav-link" href="#chat" data-nav-group="main" data-nav-icon="✦" data-nav-label="Vertex Chat" title="Vertex Chat" aria-label="Vertex Chat">
+              <a class="nav-link" href="#chat" data-nav-group="main" data-nav-icon="✦" data-nav-label="AI Console" title="AI Console" aria-label="AI Console">
                 <span class="nav-icon" aria-hidden="true">✦</span>
-                <span class="nav-label">Vertex Chat</span>
+                <span class="nav-label">AI Console</span>
               </a>
             </div>
           </section>
@@ -70,17 +70,17 @@
           <section class="nav-group" data-group="space">
             <button class="nav-group-toggle" type="button" aria-expanded="true" data-group-key="space" title="SPACE">
               <span class="nav-group-badge" aria-hidden="true">S</span>
-              <span class="nav-group-label">SPACE</span>
+              <span class="nav-group-label">SYSTEMS</span>
               <span class="nav-group-chevron" aria-hidden="true">▾</span>
             </button>
             <div class="nav-group-items">
-              <a class="nav-link" href="#mission-control" data-nav-group="space" data-nav-icon="◉" data-nav-label="Mission Control" title="Mission Control" aria-label="Mission Control">
+              <a class="nav-link" href="#mission-control" data-nav-group="space" data-nav-icon="◉" data-nav-label="Operations" title="Operations" aria-label="Operations">
                 <span class="nav-icon" aria-hidden="true">◉</span>
-                <span class="nav-label">Mission Control</span>
+                <span class="nav-label">Operations</span>
               </a>
-              <a class="nav-link" href="{{ url_for('sky_explorer') }}" data-nav-group="space" data-nav-icon="☄" data-nav-label="Sky Explorer" title="Sky Explorer" aria-label="Sky Explorer">
+              <a class="nav-link" href="{{ url_for('sky_explorer') }}" data-nav-group="space" data-nav-icon="☄" data-nav-label="Sky Module" title="Sky Module" aria-label="Sky Module">
                 <span class="nav-icon" aria-hidden="true">☄</span>
-                <span class="nav-label">Sky Explorer</span>
+                <span class="nav-label">Sky Module</span>
               </a>
               <a class="nav-link" href="#planets" data-nav-group="space" data-nav-icon="⬤" data-nav-label="Planets" title="Planets" aria-label="Planets">
                 <span class="nav-icon" aria-hidden="true">⬤</span>
@@ -90,9 +90,9 @@
                 <span class="nav-icon" aria-hidden="true">◌</span>
                 <span class="nav-label">NASA Image</span>
               </a>
-              <a class="nav-link" href="#news" data-nav-group="space" data-nav-icon="▦" data-nav-label="Space News" title="Space News" aria-label="Space News">
+              <a class="nav-link" href="#news" data-nav-group="space" data-nav-icon="▦" data-nav-label="Intel Feed" title="Intel Feed" aria-label="Intel Feed">
                 <span class="nav-icon" aria-hidden="true">▦</span>
-                <span class="nav-label">Space News</span>
+                <span class="nav-label">Intel Feed</span>
               </a>
               <a class="nav-link" href="#agencies" data-nav-group="space" data-nav-icon="✧" data-nav-label="Agencies" title="Agencies" aria-label="Agencies">
                 <span class="nav-icon" aria-hidden="true">✧</span>
@@ -104,13 +104,13 @@
           <section class="nav-group" data-group="learning">
             <button class="nav-group-toggle" type="button" aria-expanded="true" data-group-key="learning" title="LEARNING">
               <span class="nav-group-badge" aria-hidden="true">L</span>
-              <span class="nav-group-label">LEARNING</span>
+              <span class="nav-group-label">TOOLS</span>
               <span class="nav-group-chevron" aria-hidden="true">▾</span>
             </button>
             <div class="nav-group-items">
-              <a class="nav-link" href="#space-quiz" data-nav-group="learning" data-nav-icon="✎" data-nav-label="Space Quiz Academy" title="Space Quiz Academy" aria-label="Space Quiz Academy">
+              <a class="nav-link" href="#space-quiz" data-nav-group="learning" data-nav-icon="✎" data-nav-label="Quiz Engine" title="Quiz Engine" aria-label="Quiz Engine">
                 <span class="nav-icon" aria-hidden="true">✎</span>
-                <span class="nav-label">Space Quiz Academy</span>
+                <span class="nav-label">Quiz Engine</span>
               </a>
               <a class="nav-link" href="#project-summary" data-nav-group="learning" data-nav-icon="▣" data-nav-label="Project Summary" title="Project Summary" aria-label="Project Summary">
                 <span class="nav-icon" aria-hidden="true">▣</span>
@@ -126,9 +126,9 @@
               <span class="nav-group-chevron" aria-hidden="true">▾</span>
             </button>
             <div class="nav-group-items">
-              <a class="nav-link" href="{{ url_for('mission_commander') }}" data-nav-group="creator" data-nav-icon="⟡" data-nav-label="Mission Commander" title="Mission Commander" aria-label="Mission Commander">
+              <a class="nav-link" href="{{ url_for('mission_commander') }}" data-nav-group="creator" data-nav-icon="⟡" data-nav-label="Architect Profile" title="Architect Profile" aria-label="Architect Profile">
                 <span class="nav-icon" aria-hidden="true">⟡</span>
-                <span class="nav-label">Mission Commander</span>
+                <span class="nav-label">Architect Profile</span>
               </a>
               <a class="nav-link" href="#about" data-nav-group="creator" data-nav-icon="i" data-nav-label="About" title="About Vertex" aria-label="About Vertex">
                 <span class="nav-icon" aria-hidden="true">i</span>
@@ -163,10 +163,10 @@
       <section id="chat" class="section-grid">
         <div class="section-heading">
           <p class="eyebrow">Assistant</p>
-          <h2>Chat With Vertex</h2>
+          <h2>AI Command Console</h2>
         </div>
 
-        <div class="chat-panel glass-panel" aria-label="VERTEX chatbot">
+        <div class="chat-panel glass-panel" aria-label="Vertex AI console">
           <div class="avatar-bar">
             <!-- The avatar is built with simple HTML and CSS so it stays lightweight. -->
             <div id="vertexAvatar" class="vertex-avatar" aria-hidden="true">
@@ -175,7 +175,7 @@
             </div>
             <div>
               <h3>VERTEX AI Core</h3>
-              <p id="avatarStatus">Ready for your next space question.</p>
+              <p id="avatarStatus">Ready for your next request.</p>
             </div>
             <div class="voice-waveform" id="voiceWaveform" aria-hidden="true">
               <span></span><span></span><span></span><span></span><span></span>
@@ -190,7 +190,7 @@
               </div>
               <span id="voiceModeStatus" class="voice-status-pill">Voice Mode: Ready</span>
             </div>
-            <p id="voiceStatusText" class="voice-status-text" aria-live="polite">Tap Talk to Vertex and ask a question out loud.</p>
+            <p id="voiceStatusText" class="voice-status-text" aria-live="polite">Tap Talk to Vertex and ask a request out loud.</p>
             <div class="voice-control-grid">
               <button id="voiceButton" class="hero-button primary voice-cta" type="button" aria-label="Talk to Vertex by voice">🎤 Talk to Vertex</button>
               <button id="voiceRetryButton" class="secondary-button" type="button" aria-label="Try voice recognition again" hidden>Try Again</button>
@@ -207,7 +207,7 @@
           <div id="chatMessages" class="chat-messages">
             <div class="message bot">
               <span class="speaker">VERTEX</span>
-              <p>Hello Explorer! I am Vertex.<br>Ask me anything about space.</p>
+              <p>Hello. I am Vertex AI Operating System.<br>Ask me about the dashboard, AI, or space data.</p>
             </div>
           </div>
 
@@ -224,7 +224,7 @@
               id="userInput"
               type="text"
               name="message"
-              placeholder="Ask about Mars..."
+              placeholder="Ask Vertex about Mars, AI status, or the dashboard..."
               autocomplete="off"
               required
             >
@@ -237,7 +237,7 @@
         <div class="section-heading with-action">
           <div>
             <p class="eyebrow">Live Tracker</p>
-            <h2>Mission Control</h2>
+            <h2>Operations Center</h2>
           </div>
           <button id="refreshMissionButton" class="secondary-button" type="button">Refresh</button>
         </div>
@@ -249,7 +249,7 @@
 
           <div class="glass-panel launch-panel">
             <div class="launch-panel-header">
-              <h3>Rocket Launch Dashboard</h3>
+              <h3>Launch Intelligence</h3>
               <p id="missionUpdatedText" class="card-meta">Last updated: loading...</p>
             </div>
             <div id="launchList" class="launch-list">
@@ -273,7 +273,7 @@
       <section id="news" class="section-grid">
         <div class="section-heading">
           <p class="eyebrow">Mission Updates</p>
-          <h2>Space News</h2>
+          <h2>Intelligence Feed</h2>
         </div>
 
         <div id="newsGrid" class="card-grid">
@@ -313,7 +313,7 @@
         <div class="section-heading with-action">
           <div>
             <p class="eyebrow">Game Academy</p>
-            <h2>Space Quiz Academy</h2>
+            <h2>Quiz Engine</h2>
           </div>
           <div class="quiz-actions">
             <button id="dailyQuizButton" class="secondary-button" type="button">Daily Quiz</button>
@@ -468,9 +468,9 @@
           <section id="certificatePanel" class="certificate-panel" hidden>
             <div class="certificate-card">
               <span class="brand-mark">V</span>
-              <p class="eyebrow">VERTEX Space Explorer Certificate</p>
+              <p class="eyebrow">Vertex AI OS Certificate</p>
               <h3 id="certificateName">Explorer</h3>
-              <p id="certificateDetails">Completed Space Quiz Academy.</p>
+              <p id="certificateDetails">Completed the Vertex quiz engine.</p>
               <button id="printCertificateButton" class="secondary-button" type="button">Print Certificate</button>
             </div>
           </section>
@@ -484,21 +484,21 @@
           <article>
             <h3>What Is Vertex?</h3>
             <p>
-              VERTEX is a space-themed AI assistant dashboard made with Python, Flask,
-              HTML, CSS, JavaScript, NASA data, and an optional Groq AI brain.
+              Vertex AI Operating System is a portfolio-ready Flask application that combines
+              an AI console, local knowledge base, live data modules, voice controls, and diagnostics.
             </p>
           </article>
           <article>
             <h3>What Problem Does It Solve?</h3>
             <p>
-              It makes space learning more interactive by combining chatbot answers,
-              space facts, NASA images, mission data, and a quiz in one demo.
+              It turns separate AI and data features into one operating dashboard so users can
+              ask questions, inspect live information, practice with quizzes, and test AI readiness.
             </p>
           </article>
           <article>
             <h3>Features</h3>
             <ul>
-              <li>Chatbot with local brain and optional AI API.</li>
+              <li>AI console with local brain and optional Groq API.</li>
               <li>NASA image, ISS tracker, launches, planets, and agencies.</li>
               <li>Voice input, speech output, themes, quiz, and presentation mode.</li>
             </ul>
@@ -515,7 +515,7 @@
             <h3>What I Learned</h3>
             <p>
               I learned how a web app sends requests, loads data, handles errors,
-              stores settings, and connects a simple chatbot to optional AI.
+              stores settings, and connects a local knowledge system to optional hosted AI.
             </p>
           </article>
         </div>
@@ -523,20 +523,20 @@
 
       <section id="about" class="about-section glass-panel">
         <p class="eyebrow">About Vertex</p>
-        <h2>Built For A School Demo</h2>
+        <h2>Built As A Portfolio Project</h2>
 
         <div class="about-grid">
           <article>
             <h3>What Vertex Is</h3>
             <p>
-              VERTEX is a futuristic space-themed AI chatbot made as a beginner-friendly
-              school project. It helps students ask questions and explore space facts.
+              Vertex AI Operating System is a polished Flask dashboard that presents AI, data,
+              voice, quiz, and diagnostics features through one cohesive command center.
             </p>
           </article>
           <article>
             <h3>What It Can Do</h3>
             <ul>
-              <li>Answer simple space questions.</li>
+              <li>Answer questions through a local knowledge base and optional AI API.</li>
               <li>Show NASA's picture of the day.</li>
               <li>Track the ISS with live or demo data.</li>
               <li>Show planets, agencies, launches, and news.</li>
@@ -556,9 +556,9 @@
             <h3>6-Day Roadmap</h3>
             <ol>
               <li>Day 1: Project setup.</li>
-              <li>Day 2: Chatbot brain.</li>
+              <li>Day 2: Local AI response layer.</li>
               <li>Day 3: NASA API and dashboard.</li>
-              <li>Day 4: Mission Control, voice, and speech.</li>
+              <li>Day 4: Operations center, voice, and speech.</li>
               <li>Day 5: Futuristic assistant experience.</li>
               <li>Day 6: Final testing and presentation.</li>
             </ol>
@@ -566,8 +566,8 @@
         </div>
 
         <p class="school-note">
-          School project note: VERTEX is designed for learning and demos. It keeps the code
-          simple, uses comments, and avoids heavy libraries so a Class 7 student can explain it.
+          Portfolio note: Vertex keeps the Flask structure simple and readable while showing
+          production-minded fallbacks, route organization, environment configuration, and UI polish.
         </p>
       </section>
     </main>

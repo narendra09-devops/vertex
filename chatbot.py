@@ -1,8 +1,7 @@
-"""Simple chatbot brain for the VERTEX space chatbot.
+"""AI response brain for Vertex AI Operating System.
 
-This file keeps the space-answer logic separate from Flask. That makes the
-project easier to understand because the web app and the chatbot brain each
-have their own job.
+This file keeps the answer logic separate from Flask. That makes the app easier
+to understand because the web layer and AI response layer each have their own job.
 """
 
 import json
@@ -27,7 +26,13 @@ UNKNOWN_REPLY = (
     "dark matter, rockets, NASA, ISRO, SpaceX, Apollo, Artemis, Chandrayaan, Mangalyaan, Gaganyaan, "
     "Aditya-L1, the ISS, Hubble, James Webb, Voyager, asteroids, comets, meteors, or meteorites."
 )
-EMPTY_REPLY = "Please type a space question for VERTEX."
+EMPTY_REPLY = "Please type a request for Vertex."
+APP_IDENTITY_REPLY = (
+    "Vertex AI Operating System is a Flask-based AI command center.\n\n"
+    "It combines a local knowledge base, optional Groq AI, live data modules, "
+    "voice controls, quizzes, diagnostics, and a polished dashboard UI. "
+    "The project is designed as a compact full-stack AI portfolio application."
+)
 GROQ_MODEL = os.getenv("GROQ_MODEL", "llama-3.1-8b-instant")
 GROQ_TIMEOUT_SECONDS = float(os.getenv("GROQ_TIMEOUT_SECONDS", "12"))
 GROQ_STATUS_CACHE_SECONDS = 60
@@ -235,7 +240,7 @@ def ask_groq_ai(user_message):
     """Ask Groq for a short, safe, student-friendly space answer.
 
     The import stays inside this function so the app can still run without the
-    Groq package installed. That keeps offline school demo mode reliable.
+    Groq package installed. That keeps offline portfolio demo mode reliable.
     """
     started_at = time.perf_counter()
 
@@ -261,11 +266,10 @@ def ask_groq_ai(user_message):
                 {
                     "role": "system",
                     "content": (
-                        "You are VERTEX, a friendly space AI for a Class 7 school project. "
-                        "Behave like a NASA assistant, ISRO assistant, space teacher, and "
-                        "friendly AI helper. Answer only space, astronomy, rocket, satellite, "
-                        "planet, and science-learning questions. Keep answers educational, "
-                        "safe, and easy for Class 7. Use 5 to 8 short lines maximum. Include "
+                        "You are Vertex AI Operating System, a polished portfolio AI console. "
+                        "Help users understand the app's AI behavior, data modules, NASA/ISRO-style "
+                        "concepts, astronomy, rockets, satellites, planets, and science-learning "
+                        "questions. Keep answers educational, safe, and concise. Use 5 to 8 short lines maximum. Include "
                         "one simple fun fact when useful. If you are unsure, say so clearly "
                         "instead of guessing. Do not invent missions, dates, or discoveries."
                     )
@@ -317,7 +321,7 @@ def get_ai_status():
             "api_key_loaded": True,
             "mode": "online" if connected else "offline",
             "message": (
-                "Local answers are checked first. Groq helps when VERTEX needs a real AI answer."
+                "Local answers are checked first. Groq helps when Vertex needs a hosted AI answer."
                 if connected else
                 f"Groq is configured, but unavailable: {groq_status['error']}"
             ),
@@ -332,9 +336,9 @@ def get_ai_status():
         "api_key_loaded": api_key_loaded,
         "mode": "offline",
         "message": (
-            "Groq is selected, but no API key is set. VERTEX is using the local brain."
+            "Groq is selected, but no API key is set. Vertex is using the local brain."
             if provider == "groq" else
-            "AI_PROVIDER is local. VERTEX is using the beginner-friendly JSON knowledge brain."
+            "AI_PROVIDER is local. Vertex is using the JSON knowledge brain."
         ),
         "model": GROQ_MODEL,
         "key_status": mask_key_status(),
@@ -368,13 +372,27 @@ def get_vertex_response(user_message):
     if not clean_message:
         return EMPTY_REPLY
 
+    normalized_message = clean_message.lower()
+    if any(
+        phrase in normalized_message
+        for phrase in (
+            "what is vertex",
+            "vertex ai operating system",
+            "about vertex",
+            "explain vertex",
+            "vertex project"
+        )
+    ):
+        update_last_ai_result("local", APP_IDENTITY_REPLY, time.perf_counter())
+        return APP_IDENTITY_REPLY
+
     local_answer = find_local_answer(clean_message)
     if local_answer:
         update_last_ai_result("local", local_answer, time.perf_counter())
         return local_answer
 
     # The local brain always gets first chance. If it does not know the answer,
-    # VERTEX tries Groq only when the provider and key are both ready.
+    # Vertex tries Groq only when the provider and key are both ready.
     if should_use_groq():
         return ask_groq_ai(clean_message)
 

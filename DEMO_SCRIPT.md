@@ -1,23 +1,19 @@
-# VERTEX Demo Script
+# Vertex AI Operating System Demo Script
 
-## 2-3 Minute Speaking Script
+## 2-3 Minute Portfolio Script
 
-Good morning respected teacher and my friends.
+Hello, my project is called Vertex AI Operating System.
 
-My project is called VERTEX, which means Space AI Assistant. I built it as a Class 7 school project to make learning about space more interesting and interactive.
+It is a Flask-based AI dashboard that combines a local knowledge base, optional Groq AI, live data modules, voice controls, quizzes, and diagnostics into one operating-system style interface.
 
-I chose this idea because many students like space, rockets, planets, and astronauts. Instead of only reading facts from a book, VERTEX lets us ask questions, see space data, and explore a dashboard.
+The first section is the AI command console. I can ask Vertex a question such as "Tell me about Mars" or "What is the AI status?" The app checks a local JSON knowledge base first, so it still works even without an external AI key.
 
-First, this is the chatbot section. I can ask VERTEX a space question, like "Tell me about Mars." The app first checks its local brain, which is a JSON knowledge file. This makes the project work even without internet.
+If a Groq API key is configured, Vertex can use hosted AI for questions that are not covered locally. If the key is missing or the API is unavailable, the app returns a friendly fallback instead of breaking.
 
-I also added optional real AI support using the Groq API. If a Groq API key is added, VERTEX can answer extra questions using AI. If there is no key, the app still works in offline demo mode.
+The dashboard also includes NASA Picture of the Day, ISS tracking, launch intelligence, planets, agencies, and a Stellarium-powered sky module. Each external feature has safe fallback behavior so the demo remains stable.
 
-Next, this is the NASA Picture of the Day section. The Flask app asks NASA for a space image. If the NASA API is not available, VERTEX shows a backup image so the demo does not fail.
+Vertex also includes voice input, text-to-speech, theme controls, presentation mode, and a quiz engine with categories, timers, review mode, achievements, leaderboard, and certificate output.
 
-This is Mission Control. It shows the International Space Station location and a rocket launch dashboard. The ISS tracker can use live data, and the launches are shown from local demo data.
+From an engineering point of view, this project demonstrates Flask routes, JSON APIs, environment variables, frontend fetch calls, localStorage, browser speech APIs, error handling, and deployment readiness.
 
-VERTEX also has planet cards, space agency cards, voice input, text-to-speech, a space quiz, theme switcher, and presentation mode. Presentation mode makes the screen cleaner for showing the project.
-
-While making this project, I learned Python, Flask routes, APIs, JSON data, HTML, CSS, JavaScript, localStorage, and how a chatbot can use both local knowledge and optional AI.
-
-In conclusion, VERTEX is not only a chatbot. It is a complete space learning dashboard. Thank you.
+In summary, Vertex AI Operating System is a compact but polished full-stack AI portfolio project.

@@ -1,4 +1,4 @@
-// Mission Commander profile motion stays lightweight so the page feels polished without heavy effects.
+// Architect profile motion stays lightweight so the page feels polished without heavy effects.
 
 const missionBody = document.body;
 const missionLog = document.querySelector("#missionLog");
